@@ -1,5 +1,3 @@
-Welcome to the kubevpn wiki!
-
 ## Architecture
 ### Connect mode
 create a tunnel with port-forward, add route to virtual interface, like tun0, forward taffic thougth tunnel to remote traffic manager.  
