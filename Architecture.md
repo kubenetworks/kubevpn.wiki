@@ -27,11 +27,11 @@ base on connect mode, inject a container to controller, use iptables to block al
 ### Mesh mode
 base on reverse mode, using envoy as proxy, if headers have special key-value pair, it will route to local machine, if not, use origin service.
 ```text
-┌──────────┐    ┌─────────┌────────────┐    ┌──────────┐
-│ ServiceA ├───►│ sidecar ├─► ServiceB │─┌─►│ ServiceC │
-└──────────┘    └────┌────┘────────────┘ │  └──────────┘
-                header: a=1              │
-                 ┌───┘──────┐            │
-                 │ ServiceB'├────────────┘
+┌──────────┐    ┌─────────┌────────────┐     ┌──────────┐
+│ ServiceA ├───►│ sidecar ├─► ServiceB │─►┌─►│ ServiceC │
+└──────────┘    └────┌────┘────────────┘  │  └──────────┘
+                header: a=1               │
+                 ┌───┘──────┐             │
+                 │ ServiceB'├─────────────┘
                  └──────────┘
 ```
